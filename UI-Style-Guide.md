@@ -64,16 +64,21 @@ Every piece of decoration should be moving in some capacity or react to the play
 
 Jagged Lines should be used to convey importance in the information. For instance, button backgrounds will be jagged to convey that they are clickable. Speech bubbles will also be jagged to draw the user towards the section of the screen (if we have those).
 
-### Example of Jagged Shapes
+#### Regarding Animation
+Jagged Shapes should have a set framerate. A framerate can be imposed via shader if the animation is set up to update animations on a fixed FPS (like the buttons). Jagged Shapes should update at 4 FPS.
+
+#### Example of Jagged Shapes
 <img alt="example of jagged shapes" src="https://github.com/user-attachments/assets/0ffb5157-a70c-44d6-b523-cd442d1c08b5" />
 
 ### Smooth Curves
 
 Smooth Curves should be used to convey a continuity in movement. Smooth curves are used mostly in the menus.
 
-### Example of Smooth Curves
+#### Example of Smooth Curves
 <img alt="example of smooth curves" src="https://github.com/user-attachments/assets/f8dfe0ce-93d7-4f1e-be11-e8f6b63e5581" />
 
+#### Regarding Animation (could change later)
+Smooth curves should be continuously animated. A framerate should not be imposed on these animations as this would break fluidity of movement and make it feel choppy. 
 
 ## Example Components
 
