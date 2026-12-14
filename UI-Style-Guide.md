@@ -28,3 +28,8 @@ If we need alternative colors for any item, we should pick from the following co
 
 <img alt="secondary color palette" src="https://github.com/user-attachments/assets/d9d52141-d019-4115-aaff-c5793f260dbc" />
 
+Red will exist as our enemy indicator.
+
+Green, orange, and red should be used for health indication.
+
+Blue and Violet can be used for alternative bits of information or for more in-world information like waypoints/interaction markers/rail-slide markers.
