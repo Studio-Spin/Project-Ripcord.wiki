@@ -53,3 +53,29 @@ For body text, the move might be to use [BBH Hegarty](https://fonts.google.com/s
 
 An ideal font size would be size 22 for BBH Hegarty.
 
+## Decoration
+
+### Animation
+Every piece of decoration should be moving in some capacity or react to the player's input. 
+<img alt="animation for player input" src="https://github.com/user-attachments/assets/8dc0e968-008c-488a-8796-ad026533681b" />
+*note: the colors are not correct to the palette. This was for the test build for the animation.*
+
+### Jagged Shapes
+
+Jagged Lines should be used to convey importance in the information. For instance, button backgrounds will be jagged to convey that they are clickable. Speech bubbles will also be jagged to draw the user towards the section of the screen (if we have those).
+
+### Example of Jagged Shapes
+<img alt="example of jagged shapes" src="https://github.com/user-attachments/assets/0ffb5157-a70c-44d6-b523-cd442d1c08b5" />
+
+### Smooth Curves
+
+Smooth Curves should be used to convey a continuity in movement. Smooth curves are used mostly in the menus.
+
+### Example of Smooth Curves
+<img alt="example of smooth curves" src="https://github.com/user-attachments/assets/f8dfe0ce-93d7-4f1e-be11-e8f6b63e5581" />
+
+
+## Example Components
+
+### Button
+<img alt="example of button" src="https://github.com/user-attachments/assets/aaf3328b-cd52-4be0-afaf-8ae2f3149e2e" />
