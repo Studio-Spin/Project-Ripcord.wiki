@@ -6,9 +6,11 @@
 We want to make this palette as contrast heavy as we can to match the vibe of the game (low-poly and action-packed).
 
 ## Primary Color
-Ivory (#FFFDEA) will be our text/foreground.
+Ivory (#FFFDEA) will be our text/foreground. 
 
 ### Full Range
+Use gunmetal if text needs to react to user input in any way. 
+
 <img alt="full range of primary color" src="https://github.com/user-attachments/assets/fba4a470-c313-4978-b566-8f3e48f4de4e" />
 
 
