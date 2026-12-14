@@ -6,15 +6,22 @@
 
 ## Pillars 
 
-All art in the game is based on three foundations: Punk, Mechanical, and Exaggeration
+All art in the game is based on three foundations: Punk, Mystical, and Mechanical. Every part of this games visuals/sounds/feel should embody these as followed:
 
 ### PUNK
 
-Grungy textures, street culture, 
+Grungy textures, street culture, and attitude. Someone skating by you and hitting tricks that seem impossible. Graffiti on a billboard.
 
+(Bright Colors, Contrasting Forms/Shapes, Like a comic come to life)
+
+### MYSTICAL
+
+Shadowy Forms, bursts of energy. Mist that you can't see through. The chill in the air when you turn a wrong corner.
+
+(Muted purples and pinks, wispy FX, organic shapes)
 
 ### MECHANICAL
 
-Metal and 
+Complicated machinery. Metal creaking together and sparking. Artificial and smooth, little to no imperfections. The future right in front of you.
 
-### EXAGGERATION
+(Extremely Smooth shapes, Dark reds and Greys, Reflective surfaces)
