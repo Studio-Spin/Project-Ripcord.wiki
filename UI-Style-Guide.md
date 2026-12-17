@@ -23,7 +23,7 @@ Strawberry Red (#FF4141) will be our accent color for important elements.
 
 Links to all reds can be found here: [coolors.co](https://coolors.co/fffdea-000105-ff4141-ec171e-98000d-2f0004)
 #### Full Range
-<img alt="full range of secondary color" src="https://github.com/user-attachments/assets/21a4d6e6-3444-4214-abd5-42ffb8362dd3" />
+<img alt="red color palette" src="https://github.com/user-attachments/assets/d90c3d5f-f173-4eaa-8e4a-11fa7fc85b77" />
 
 ### Background Color
 Black will be our background/outlines. We are to only use the black provided.
