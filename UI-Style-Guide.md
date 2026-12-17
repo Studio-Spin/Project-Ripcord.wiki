@@ -21,6 +21,7 @@ Use gunmetal if text needs to react to user input in any way.
 ### Secondary Color
 Strawberry Red (#FF4141) will be our accent color for important elements.
 
+Links to all reds can be found here: [coolors.co](https://coolors.co/fffdea-000105-ff4141-ec171e-98000d-2f0004)
 #### Full Range
 <img alt="full range of secondary color" src="https://github.com/user-attachments/assets/21a4d6e6-3444-4214-abd5-42ffb8362dd3" />
 
