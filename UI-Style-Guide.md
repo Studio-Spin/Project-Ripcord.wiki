@@ -3,6 +3,7 @@
 ## Color Palettes
 
 Full color palette can be found on [coolors.co](https://coolors.co/fffdea-353a3b-e6a161-52d86b-56c7d8-e289da-000105-ff4141-98000d-2f0004)
+<img alt="range-color-palette" src="https://github.com/user-attachments/assets/8317e1ab-0e42-4069-b8dd-53f9aba9a6b9" />
 ### Main Color Palette
 <img alt="main color palette" src="https://github.com/user-attachments/assets/4d562579-08e4-488b-9cbd-01ece3676bf1" />
 
