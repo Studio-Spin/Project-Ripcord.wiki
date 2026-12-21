@@ -25,3 +25,28 @@ Shadowy Forms, bursts of energy. Mist that you can't see through. The chill in t
 Complicated machinery. Metal creaking together and sparking. Artificial and smooth, little to no imperfections. The future right in front of you.
 
 (Extremely Smooth shapes, Dark reds and Greys, Reflective surfaces)
+
+
+## Why These Pillars?
+
+Ripcord
+
+## Technical Specs
+
+### T
+
+# Modelling -> Animation
+
+## Modelling
+
+## UVs And Textures
+
+## Rigging and Animating
+
+## Export
+
+# VFX and Shaders
+
+## VFX
+
+## Shaders
