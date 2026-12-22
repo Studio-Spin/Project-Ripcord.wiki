@@ -31,7 +31,25 @@ Complicated machinery. Metal creaking together and sparking. Artificial and smoo
 
 Ripcord takes place in an intersection of these, with Spin Kid and their design being very Punk and stand out, the environments they find themselves in being very mystical/ruined areas, and the enemies they face being a combination of Mystical and Mechanical objects. The RIPCORD that Spin Kid uses themselves is a mechanical, scrapped together weapon. Refer to our GDD for more specifics on how these all should work together to make the game feel.
 
+## Colors
+
+Based on our 3 Pillars, the colors should help support these ideas. 
+
+### Punk Colors
+
+Punk characters and effects should be bright and the most saturated colors on screen at all times. 
+
+
+### Mystical Colors
+
+Mystical characters/objects should have a fairly monochromatic color pallete, focusing on warmer colors with medium saturation.
+
+### Mechanical Colors
+
+Mechanical colors should focus on cold or neutral grays.
+
 ## Technical Specs
+
 
 
 # Modelling -> Animation
