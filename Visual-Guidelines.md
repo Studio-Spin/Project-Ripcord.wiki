@@ -12,7 +12,7 @@ All art in the game is based on three foundations: Punk, Mystical, and Mechanica
 
 Grungy textures, street culture, and attitude. Someone skating by you and hitting tricks that seem impossible. Graffiti on a billboard.
 
-(Bright Colors, Contrasting Forms/Shapes, Like a comic come to life)
+(Bright Colors, Contrasting Forms/Shapes, Jagged Edges, Collage-esque textures, Like a comic come to life)
 
 ### MYSTICAL
 
@@ -24,16 +24,15 @@ Shadowy Forms, bursts of energy. Mist that you can't see through. The chill in t
 
 Complicated machinery. Metal creaking together and sparking. Artificial and smooth, little to no imperfections. The future right in front of you.
 
-(Extremely Smooth shapes, Dark reds and Greys, Reflective surfaces)
+(Smooth shapes, Dark reds and Greys, Reflective surfaces)
 
 
 ## Why These Pillars?
 
-Ripcord
+Ripcord takes place in an intersection of these, with Spin Kid and their design being very Punk and stand out, the environments they find themselves in being very mystical/ruined areas, and the enemies they face being a combination of Mystical and Mechanical objects. The RIPCORD that Spin Kid uses themselves is a mechanical, scrapped together weapon. Refer to our GDD for more specifics on how these all should work together to make the game feel.
 
 ## Technical Specs
 
-### T
 
 # Modelling -> Animation
 
