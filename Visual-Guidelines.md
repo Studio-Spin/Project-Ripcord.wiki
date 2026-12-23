@@ -37,14 +37,20 @@ Based on our 3 Pillars, the colors should help support these ideas.
 
 ### Punk Colors
 
+<img width="341" height="217" alt="Screenshot 2026-12-22 at 1 40 59 PM" src="https://github.com/user-attachments/assets/efa23dca-9443-4e53-ae1a-8df61e694b2c" />
+
 Punk characters and effects should be bright and the most saturated colors on screen at all times. 
 
 
 ### Mystical Colors
 
+<img width="1200" height="673" alt="Screenshot 2026-12-22 at 1 20 20 PM" src="https://github.com/user-attachments/assets/7cb9769f-7299-45a9-837a-0b0d28d544d2" />
+
 Mystical characters/objects should have a fairly monochromatic color pallete, focusing on warmer colors with medium saturation.
 
 ### Mechanical Colors
+
+<img width="378" height="235" alt="Screenshot 2026-12-22 at 1 40 18 PM" src="https://github.com/user-attachments/assets/e546f958-8569-4207-a56c-4dd425eabfdd" />
 
 Mechanical colors should focus on cold or neutral grays.
 
