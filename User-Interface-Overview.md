@@ -2,6 +2,12 @@
 
 There are many moving parts to the user interface, and Zach the younger will not always be available to fix UI bugs.
 
+## Up-to-date UI Snapshots
+
+### Start Menu
+<img alt="start menu UI v1.0" src="https://github.com/user-attachments/assets/112c19c2-8d1c-48f2-aa23-8a9951e441e1" />
+
+
 ## Concept UI
 
 Here's a collection of the concept art thus far!
